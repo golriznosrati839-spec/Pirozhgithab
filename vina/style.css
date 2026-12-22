@@ -830,3 +830,7 @@ section{
   background: var(--black);
   color:#fff;
 }
+
+.my-name{
+  font-size: 20px;
+}
