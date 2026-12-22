@@ -833,6 +833,10 @@ section{
 
 .my-name{
   font-size: 20px;
-  margin-left: 40px;
+  margin-right: 4px;
 }
 
+.my-name2{
+  font-size: 16px;
+  /* margin-left: 40px; */
+}
